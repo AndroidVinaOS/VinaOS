@@ -1,0 +1,8 @@
+/gsi/
+/backup/
+/build/
+/logs/
+*.img
+*.img.xz
+*.img.gz
+*.img.zst
