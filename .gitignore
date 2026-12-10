@@ -6,3 +6,6 @@
 *.img.xz
 *.img.gz
 *.img.zst
+
+# Release binaries
+/release/
